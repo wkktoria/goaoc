@@ -43,7 +43,7 @@ func solvePart2(lines []string) int {
 	for i := range len(nums) {
 		seen := make(map[int]bool)
 
-		for j := i + i; j < len(nums); j++ {
+		for j := i + 1; j < len(nums); j++ {
 			needed := 2020 - nums[i] - nums[j]
 
 			if seen[needed] {
