@@ -1,21 +1,73 @@
 # goaoc
 
-Run tests:
+My solutions for [Advent of Code](https://adventofcode.com), written in Go 🐹.
 
-```bash
-go test ./<year>/day<day>
-```
+## Requirements
 
-Run solution:
+- [Go](https://go.dev/dl) 1.22+
+
+## Usage
+
+### Run a solution
 
 ```bash
 go run ./<year>/day<day>
 ```
 
-Generate files for day:
+Example:
 
+```bash
+go run ./2020/day01
 ```
-chmod +x scripts/new-day.sh
 
+
+### Run tests
+
+```bash
+go test ./<year>/day<day>
+```
+
+Example:
+
+```bash
+go test ./2020/day01
+```
+
+### Generate a new day
+
+Create the directory and starter files (`main.go`, `main_test.go`, and `input.txt`) for a given year and day:
+
+```bash
+chmod +x scripts/new-day.sh
 ./scripts/new-day.sh <year> <day>
+```
+
+Example:
+
+```bash
+./scripts/new-day.sh 2026 1
+```
+
+This creates:
+
+```text
+2026/
+    day01/
+        input.txt
+        main_test.go
+        main.go
+```
+
+## Project structure
+
+```text
+./
+    2020/ # Solutions for Advent of Code 2020
+        day01/ # Day 1 solution, tests, and input
+        day02/ # Day 2 solution, tests, and input
+    internal/ # Shared internal packages
+        input/ # Helpers for reading and parsing input files
+    scripts/ # Development helper scripts
+    go.mod # Go module definition and dependencies
+    README.md # Project documentation
 ```
