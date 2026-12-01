@@ -71,11 +71,25 @@ package main
 import "testing"
 
 func TestSolvePart1(t *testing.T) {
-    // TODO: Add test cases
+	lines := []string{}
+
+	got := solvePart1(lines)
+	want := 0 // TODO: Add expected result
+
+	if got != want {
+		t.Errorf("solvePart1() = %v, want %v", got, want)
+	}
 }
 
 func TestSolvePart2(t *testing.T) {
-    // TODO: Add test cases
+	lines := []string{}
+
+	got := solvePart2(lines)
+	want := 0 // TODO: Add expected result
+
+	if got != want {
+		t.Errorf("solvePart2() = %v, want %v", got, want)
+	}
 }
 EOF
 
