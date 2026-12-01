@@ -23,6 +23,8 @@ go run ./2020/day01
 
 ### Run tests
 
+Run tests for a specific day:
+
 ```bash
 go test ./<year>/day<day>
 ```
@@ -31,6 +33,12 @@ Example:
 
 ```bash
 go test ./2020/day01
+```
+
+Run tests for all years and days:
+
+```bash
+go test ./...
 ```
 
 ### Generate a new day
