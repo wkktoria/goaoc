@@ -34,6 +34,6 @@ func TestSolvePart2(t *testing.T) {
 	want := 241861950
 
 	if got != want {
-		t.Errorf("solvePart1() = %v, want %v", got, want)
+		t.Errorf("solvePart2() = %v, want %v", got, want)
 	}
 }
