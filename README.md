@@ -66,6 +66,31 @@ This creates:
         main.go
 ```
 
+### Download input
+
+Download the Advent of Code input for an existing day:
+
+```bash
+chmod +x scripts/fetch-input.sh
+./scripts/fetch-input.sh <year> <day> <session>
+```
+
+Example:
+
+```bash
+./scripts/fetch-input.sh 2026 1 abc123...
+```
+
+This downloads the input to:
+
+```text
+2026/
+    day01/
+        input.txt
+```
+
+The session token is your session cookie from [Advent of Code](https://adventofcode.com).
+
 ## Project structure
 
 ```text
